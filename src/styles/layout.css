@@ -1,0 +1,173 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  overflow-x: clip;
+}
+
+/* Bahi-khata binding ribbon at very top */
+.binding-ribbon {
+  height: 4px;
+  width: 100%;
+  background: var(--gradient-binding);
+  flex-shrink: 0;
+}
+
+.masthead {
+  background: var(--gradient-masthead);
+  border-bottom: 1px solid var(--line-default);
+  position: relative;
+  z-index: var(--z-header);
+}
+
+.masthead-inner {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--space-3) var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.brand-mark {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  display: grid;
+  place-items: center;
+  background: var(--ink-primary);
+  color: var(--paper-sheet);
+  box-shadow: var(--shadow-indigo-btn);
+}
+
+.brand-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1;
+  color: var(--ink-primary);
+}
+
+.brand-tagline {
+  font-size: 0.72rem;
+  color: var(--ink-muted);
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.masthead-controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.main-container {
+  flex: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--space-4) var(--space-4) calc(var(--space-10) + 48px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+/* Ledger workspace grid: single column on mobile, two columns on desktop */
+.ledger-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  align-items: start;
+  min-width: 0;
+}
+
+.ledger-col-main,
+.ledger-col-side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+.app-footer {
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: var(--space-4);
+  border-top: 1px dashed var(--line-default);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+/* Small tablet / wider phones */
+@media (min-width: 600px) {
+  .masthead-inner {
+    padding: var(--space-3) var(--space-6);
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+
+  .masthead-controls {
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+  }
+
+  .main-container {
+    padding: var(--space-6) var(--space-6) calc(var(--space-10) + 48px);
+    gap: var(--space-5);
+  }
+
+  .app-footer {
+    padding: var(--space-4) var(--space-6) var(--space-6);
+  }
+}
+
+/* Desktop two-column ledger: Expenses | Balances & Settlement */
+@media (min-width: 960px) {
+  .ledger-grid {
+    grid-template-columns: minmax(0, 1.32fr) minmax(320px, 0.92fr);
+    gap: var(--space-6);
+  }
+
+  .ledger-col-side {
+    position: sticky;
+    top: var(--space-4);
+  }
+}

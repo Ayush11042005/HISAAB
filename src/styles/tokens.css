@@ -1,0 +1,134 @@
+:root {
+  /* Palette — Modern Indian Bahi-Khata */
+  --paper-canvas: #f7f1e5;
+  --paper-recessed: #efe6d5;
+  --paper-sheet: #fffdf8;
+  --paper-slip: #fcf8ee;
+  --paper-hover: #f4ecdc;
+
+  --ink-primary: #1b223d;
+  --ink-secondary: #394263;
+  --ink-muted: #5d6682;
+  --ink-inverse: #fffdf8;
+
+  --marigold: #efa11d;
+  --marigold-hover: #e0910f;
+  --marigold-active: #cc8109;
+  --marigold-ink: #8f4f00;
+  --marigold-soft: #fdf0d2;
+  --marigold-border: #d9a44b;
+
+  --bind-crimson: #9e3127;
+
+  --green-ink: #1f5c41;
+  --green-accent: #2c7353;
+  --green-soft: #e3f0e8;
+  --green-border: #b3d2bf;
+
+  --red-ink: #9c2f25;
+  --red-accent: #b53b30;
+  --red-soft: #f9e6e4;
+  --red-border: #e1b2ad;
+
+  --line-subtle: rgba(27, 34, 61, 0.11);
+  --line-default: rgba(27, 34, 61, 0.18);
+  --line-strong: rgba(27, 34, 61, 0.30);
+  --line-rule: rgba(27, 34, 61, 0.045);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.8125rem;    /* 13px */
+  --text-base: 0.9375rem;  /* 15px */
+  --text-input: 1rem;      /* 16px — exact on mobile, prevents iOS zoom */
+  --text-lg: 1.0625rem;    /* 17px */
+  --text-xl: 1.25rem;      /* 20px */
+  --text-2xl: 1.625rem;    /* 26px */
+  --text-3xl: 2rem;        /* 32px */
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* Radii — stitched ledger & printed voucher geometry */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+
+  /* Shadows — strictly indigo or marigold tinted, layered and soft */
+  --shadow-sheet:
+    0 1px 2px rgba(27, 34, 61, 0.04),
+    0 5px 14px -6px rgba(27, 34, 61, 0.09),
+    0 16px 32px -18px rgba(27, 34, 61, 0.11);
+
+  --shadow-raised:
+    0 2px 4px rgba(27, 34, 61, 0.06),
+    0 10px 22px -8px rgba(27, 34, 61, 0.15),
+    0 24px 44px -20px rgba(27, 34, 61, 0.18);
+
+  --shadow-marigold:
+    0 1px 2px rgba(168, 97, 6, 0.18),
+    0 6px 16px -6px rgba(196, 118, 12, 0.34);
+
+  --shadow-indigo-btn:
+    0 1px 2px rgba(27, 34, 61, 0.2),
+    0 6px 14px -6px rgba(27, 34, 61, 0.34);
+
+  --shadow-slip-filter:
+    drop-shadow(0 1px 1px rgba(27, 34, 61, 0.06))
+    drop-shadow(0 8px 14px rgba(27, 34, 61, 0.11));
+
+  /* Eased multi-stop gradients (cubic ease-in-out stops, used sparingly) */
+  --gradient-masthead: linear-gradient(
+    180deg,
+    #fffdf7 0%,
+    #fdfaf2 20%,
+    #faf4e8 42%,
+    #f6eee0 64%,
+    #f3ead8 82%,
+    #f0e6d2 100%
+  );
+
+  --gradient-binding: linear-gradient(
+    90deg,
+    #9e3127 0%,
+    #aa3a26 14%,
+    #be541f 32%,
+    #d4761a 52%,
+    #e5921c 72%,
+    #efa11d 88%,
+    #f3ae31 100%
+  );
+
+  --gradient-slip: linear-gradient(
+    180deg,
+    #fffef9 0%,
+    #fefcf5 28%,
+    #fcf8ee 56%,
+    #f9f3e5 82%,
+    #f6efe0 100%
+  );
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-base: 210ms;
+
+  /* Touch target floor */
+  --tap-min: 44px;
+
+  /* Z layers */
+  --z-header: 20;
+  --z-dropdown: 60;
+  --z-modal: 80;
+  --z-toast: 90;
+}
